@@ -17,6 +17,24 @@ android {
         afat {
             dimension "minApi"
         }
+    } buildTypes 
+    {
+        standalone {
+            initWith release
+            matchingFallbacks = ['release']
+        }
+        HA_private {
+            initWith release
+            matchingFallbacks = ['release']
+        }
+        HA_public {
+            initWith release
+            matchingFallbacks = ['release']
+        }
+        HA_hardcore {
+            initWith release
+            matchingFallbacks = ['release']
+        }
     }
 
     compileOptions {
